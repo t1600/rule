@@ -251,7 +251,7 @@ proxy-groups:
 
   - { name: 📹 YouTube, <<: *pr }
   - { name: 🌸 Google, <<: *pr }
-  - { name: 🤖 ChatGPT, <<: *pr }
+  - { name: 🤖 AI, <<: *pr }
   - { name: 👨🏿‍💻 GitHub, <<: *pr }
   - { name: 🐬 OneDrive, <<: *pr }
   - { name: 🪟 Microsoft, <<: *pr }
@@ -350,10 +350,16 @@ rules:
 
   #ai中转分流代理
   - DOMAIN,new.sharedchat.cc,🎯 直连
-  - DOMAIN-SUFFIX,animon.ai,🤖 ChatGPT
-  - DOMAIN-SUFFIX,nebius.com,🤖 ChatGPT
-  - DOMAIN-SUFFIX,x666.me,🤖 ChatGPT
-  - DOMAIN-SUFFIX,ai-wave.org,🤖 ChatGPT
+  - DOMAIN-SUFFIX,animon.ai,🤖 AI
+  - DOMAIN-SUFFIX,nebius.com,🤖 AI
+  - DOMAIN-SUFFIX,x666.me,🤖 AI
+  - DOMAIN-SUFFIX,ai-wave.org,🤖 AI
+  - DOMAIN-SUFFIX,acsgw.top,🤖 AI
+  - DOMAIN-SUFFIX,gateai.cc,🤖 AI
+  - DOMAIN-SUFFIX,x666.me,🤖 AI
+  - DOMAIN-SUFFIX,jiji.cc,🤖 AI
+  - DOMAIN-SUFFIX,duckcoding.ai,🤖 AI
+  - DOMAIN-SUFFIX,hf.space,🤖 AI
   - DOMAIN,ai.hybgzs.com,🎯 直连
 
   # 自定义过滤
@@ -374,7 +380,7 @@ rules:
   - GEOIP,CN,🎯 直连
 
   # 默认代理
-  - RULE-SET,ai,🤖 ChatGPT
+  - RULE-SET,ai,🤖 AI
 
   - RULE-SET,github_domain,👨🏿‍💻 GitHub
   - RULE-SET,youtube_domain,📹 YouTube
