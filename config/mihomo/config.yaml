@@ -372,6 +372,7 @@ rules:
   - DOMAIN,gh.258899.xyz,🎯 直连
   - DOMAIN-SUFFIX,gh-proxy.com,🎯 直连
   - DOMAIN-SUFFIX,cnb.cool,🎯 直连
+  - DOMAIN-SUFFIX,mypikpak.com,🚀 默认代理
 
     # 直连规则
   - RULE-SET,cn_ip,🎯 直连,no-resolve
