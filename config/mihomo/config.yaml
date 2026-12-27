@@ -157,6 +157,13 @@ proxy-groups:
     name: 手动选择
     icon: https://cdn.jsdelivr.net/gh/appshubcc/Qure_Style_SVG@main/icon/svg/common/Static.svg
     include-all-providers: true
+    proxies:
+      - 香港-自动
+      - 日本-自动
+      - 美国-自动
+      - 新加坡-自动
+      - 台湾-自动
+      - 其他节点-自动
 
   - <<: *group
     type: select
